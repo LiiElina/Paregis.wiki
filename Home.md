@@ -4,6 +4,6 @@
 * Bilde !![aga](https://siguldaspilsetasviduss-my.sharepoint.com/:i:/g/personal/elina_lilienfelde_siguldaspv_edu_lv/EUrCbPagvuJBiFAg6ArYxJQB-Ax8nBbXDGPpHsDvaNeDlg?e=ij62cJ)
 * Mērķis/Ko mācīsimies - Izvedot lapu ar visām komponentēm ir mūsu mērķis.
 #Plāns pa nedēļām:
-  1.Ned 20.Marts - 27.Marts: Sapratīsim, kas ir tas ko mēs taisam. Sameklēsim visu kas mums vajadzīgs, lai to paveiktu.
-  2.Ned 27.marts - 3.aprīlis: Sākam veidot lapas, aptuvenu dizainu (pierakstos izveidojam VĒLAMO dizainu, kuru pēc tam vai 
+  *1.Ned 20.Marts - 27.Marts: Sapratīsim, kas ir tas ko mēs taisam. Sameklēsim visu kas mums vajadzīgs, lai to paveiktu.
+  *2.Ned 27.marts - 3.aprīlis: Sākam veidot lapas, aptuvenu dizainu (pierakstos izveidojam VĒLAMO dizainu, kuru pēc tam vai 
   jau veidojot lapu programmējam), 
