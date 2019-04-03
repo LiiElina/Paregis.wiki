@@ -1,11 +1,11 @@
 # Paregis
- ### * Komanda - Elīna, Karīna, Mārtiņš
+### Komanda - Elīna, Karīna, Mārtiņš
 
-###    ![](https://user-images.githubusercontent.com/47480984/55467090-34ada380-5609-11e9-97b7-c92313499587.jpg)
-###   * Ideja - kas līdzīgs spēlei (testa lapa), kur spēlētājs iet cauri vairākām lapām, uzdevumiem iegūst 'pareģojumus' un saņem 'outputs' ar diodēm u.tml.
-###   * Mērķis - izveidot mājas lapu izmantojot Raspberry Pi3. Lapu veidojot cenšamies to izveidot dinamisku, dizaina ziņā pievilcīgu. Lapa paredzēta kā spēle vai brīvā laika kavēklis ar dažādiem jautājumiem, sensoriem, diodēm, vairākiem input veidiem. 
-###  * Plāns pa nedēļām:
-  ### 1.Ned 20.Marts - 27.Marts 
+### ![](https://user-images.githubusercontent.com/47480984/55467090-34ada380-5609-11e9-97b7-c92313499587.jpg)
+### Ideja - kas līdzīgs spēlei (testa lapa), kur spēlētājs iet cauri vairākām lapām, uzdevumiem iegūst 'pareģojumus' un saņem 'outputs' ar diodēm u.tml.
+### Mērķis - izveidot mājas lapu izmantojot Raspberry Pi3. Lapu veidojot cenšamies to izveidot dinamisku, dizaina ziņā pievilcīgu. Lapa paredzēta kā spēle vai brīvā laika kavēklis ar dažādiem jautājumiem, sensoriem, diodēm, vairākiem input veidiem. 
+### Plāns pa nedēļām:
+### 1.Ned 20.Marts - 27.Marts 
 #### Vēlamais rezultāts:
       Sapratīsim, kas ir tas ko mēs taisam. 
       Sameklēsim visu kas mums vajadzīgs, lai to paveiktu.
