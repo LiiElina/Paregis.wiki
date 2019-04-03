@@ -1,5 +1,5 @@
 # Ko mēs protam?
-## Galvenokārt mēs protam strādāt ar Raspberry Pi. Protam to ieslēgt, strādāt ar flash, veidot html lapas (pievienot css), programmēt. Esam veidojuši darbus pievienojot diodes, pogas, šajā darbā vienosim arī sensorus. Darba ietvaros būs nepieciešams arī lodēt, veidot stendu, lai savu ideju pasniegtu vizuāli pievilcīgu, tā lai piesaistītu cilvēku uzmanību. 
+## Galvenokārt mēs protam strādāt ar Raspberry Pi. Protam to ieslēgt, strādāt ar flask, veidot html lapas (pievienot css), programmēt. Esam veidojuši darbus pievienojot diodes, pogas, šajā darbā vienosim arī sensorus. Darba ietvaros būs nepieciešams arī lodēt, veidot stendu, lai savu ideju pasniegtu vizuāli pievilcīgu, tā lai piesaistītu cilvēku uzmanību. 
 # Ko mēs esam gatavi darīt?
 ## Pavadīt garas naktis nomodā, strādājot pie šī projekta. Apgūt jaunas lietas, lai projekts sanāktu iespaidīgāks. Konsultēties ar skolotājiem, mācīties pēc dažādiem video un meklēt informāciju.
 # Pienākumu sadalīšana:
