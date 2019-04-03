@@ -1,1 +1,29 @@
-Welcome to the Paregis wiki!
+# Paregis
+ ### * Komanda - Elīna, Karīna, Mārtiņš
+
+###    ![](https://user-images.githubusercontent.com/47480984/55467090-34ada380-5609-11e9-97b7-c92313499587.jpg)
+###   * Ideja - kas līdzīgs spēlei (testa lapa), kur spēlētājs iet cauri vairākām lapām, uzdevumiem iegūst 'pareģojumus' un saņem 'outputs' ar diodēm u.tml.
+###   * Mērķis/Ko mācīsimies - Izvedot lapu ar visām komponentēm ir mūsu mērķis.
+###  * Plāns pa nedēļām:
+  ### 1.Ned 20.Marts - 27.Marts 
+#### Vēlamais rezultāts:
+      Sapratīsim, kas ir tas ko mēs taisam. 
+      Sameklēsim visu kas mums vajadzīgs, lai to paveiktu.
+#### Paveiktais:
+      Mēs izveidojām grupu.
+      Vienojāmies par gala produktu- kas tas būs, ko tas darīs, kā tas izskatīsies.
+      Sākām strādāt pie darba dienasgrāmatas.
+      Sadalījām darba pienākmus.
+  ### 2.Ned 27.marts - 3.aprīlis: Sākam veidot lapas, aptuvenu dizainu. 
+#### Vēlamais:
+      Pierakstos izveidojam VĒLAMO dizainu, kuru pēc tam īstenosim.
+#### Paveiktais:
+      Izveidojām HTML lapu uz avenes caur flask, kurā atrodas poga, kuru nospiežot
+      Tiek parādīts paziņojums ar kādu vārdu no listes, python skriptā izmantojot random.
+      Tika pievienota funkcija lapai, ka tā tiek pārlādēta ik pēc x sekundēm.
+### 3.Ned 3.aprīlis - 10.aprīlis: HTML mokaps, darba dienasgrāmata, GitHub.
+#### Vēlamais:
+      Tiek strādāts pie HTML mokapa.
+      Tiek papildināta jeb izveidota darba diensagrāmata.
+      Tiek apgūtas vairākas funkcijas un iespējas, ko piedāvā GitHubs.
+
