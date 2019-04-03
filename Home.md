@@ -23,8 +23,8 @@ Pierakstos izveidojam VĒLAMO dizainu, kuru pēc tam īstenosim.
 Izveidojām HTML lapu uz avenes caur flask, kurā atrodas poga, kuru nospiežot
 Tiek parādīts paziņojums ar kādu vārdu no listes, python skriptā izmantojot random.
 Tika pievienota funkcija lapai, ka tā tiek pārlādēta ik pēc x sekundēm.
-![](https://user-images.githubusercontent.com/47480984/55471731-12b91e80-5613-11e9-94f0-cffc2ee67ba6.png)
-![](https://user-images.githubusercontent.com/47480984/55471730-12b91e80-5613-11e9-9fa7-30e9272008e1.png)
+https://github.com/CodeHuntress/Paregis/tree/master/Pogas
+
     from flask import Flask, render_template
 
 
