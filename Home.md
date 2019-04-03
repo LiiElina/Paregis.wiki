@@ -1,7 +1,7 @@
 # Paregis
 * Komanda - Elīna, Karīna, Mārtiņš
 * Ideja - kas līdzīgs spēlei (testa lapa), kur spēlētājs iet cauri vairākām lapām, uzdevumiem iegūst 'pareģojumus' un saņem 'outputs' ar diodēm u.tml.
-* Bilde [[https://github.com/CodeHuntress/Paregis.wiki.git/blob/master/img/grupas
+* Bilde [[https://github.com/CodeHuntress/Paregis.wiki.git/img/grupas_bilde.jpg]]
 * Mērķis/Ko mācīsimies - Izvedot lapu ar visām komponentēm ir mūsu mērķis.
 #Plāns pa nedēļām:
   *1.Ned 20.Marts - 27.Marts: Sapratīsim, kas ir tas ko mēs taisam. Sameklēsim visu kas mums vajadzīgs, lai to paveiktu.
