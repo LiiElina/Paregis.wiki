@@ -6,7 +6,8 @@
 ###  * Plāns pa nedēļām:
   ### 1.Ned 20.Marts - 27.Marts 
 #### Vēlamais rezultāts:
-      Sapratīsim, kas ir tas ko mēs taisam. Sameklēsim visu kas mums vajadzīgs, lai to paveiktu.
+      Sapratīsim, kas ir tas ko mēs taisam. 
+      Sameklēsim visu kas mums vajadzīgs, lai to paveiktu.
 #### Paveiktais:
       Mēs izveidojām grupu.
       Vienojāmies par gala produktu- kas tas būs, ko tas darīs, kā tas izskatīsies.
