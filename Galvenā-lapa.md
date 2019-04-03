@@ -1,7 +1,7 @@
 # Paregis
  ### * Komanda - Elīna, Karīna, Mārtiņš
 ###   * Ideja - kas līdzīgs spēlei (testa lapa), kur spēlētājs iet cauri vairākām lapām, uzdevumiem iegūst 'pareģojumus' un saņem 'outputs' ar diodēm u.tml.
-###   * Bilde 
+###    ![](https://user-images.githubusercontent.com/47480984/55467090-34ada380-5609-11e9-97b7-c92313499587.jpg)
 ###   * Mērķis/Ko mācīsimies - Izvedot lapu ar visām komponentēm ir mūsu mērķis.
 ###  * Plāns pa nedēļām:
   ### 1.Ned 20.Marts - 27.Marts 
