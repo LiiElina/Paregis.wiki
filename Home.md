@@ -25,6 +25,32 @@ Tiek parādīts paziņojums ar kādu vārdu no listes, python skriptā izmantojo
 Tika pievienota funkcija lapai, ka tā tiek pārlādēta ik pēc x sekundēm.
 ![](https://user-images.githubusercontent.com/47480984/55471731-12b91e80-5613-11e9-94f0-cffc2ee67ba6.png)
 ![](https://user-images.githubusercontent.com/47480984/55471730-12b91e80-5613-11e9-9fa7-30e9272008e1.png)
+    from flask import Flask, render_template
+
+
+    app = Flask(__name__)
+    import random 
+    siti = ["karoti", "amuru", "fizikas bibeli", "depresiju"]
+
+
+    @app.route("/")
+    def hello():
+  
+   
+       templateData = {
+     
+          'time': random.choice(siti)
+          }
+       return render_template('main.html', **templateData)
+
+
+
+   
+
+    if __name__ == "__main__":
+       app.run(host='0.0.0.0', port=80, debug=True)
+
+
 ### 3.Ned 3.aprīlis - 10.aprīlis: HTML mokaps, darba dienasgrāmata, GitHub.
 #### Vēlamais:
 Tiek strādāts pie HTML mokapa.
