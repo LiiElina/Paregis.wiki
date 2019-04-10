@@ -60,6 +60,7 @@ Attāluma sensors.
 Titullapa mājas lapai.
 #### Paveiktais:
 Ir izveidots HTML mokaps.
-Pievienojām daļēji strādājošu attāluma sensoru.
+Pievienojām daļēji strādājošu Pir kustību sensoru.
+![](https://user-images.githubusercontent.com/47480984/55859887-ae9adb00-5b7b-11e9-9807-852ac69c22e7.png)
 Papildinājām dienasgrāmatu.
 
