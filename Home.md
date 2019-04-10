@@ -61,6 +61,6 @@ Titullapa mājas lapai.
 #### Paveiktais:
 Ir izveidots HTML mokaps.
 Pievienojām daļēji strādājošu Pir kustību sensoru.
-![](https://user-images.githubusercontent.com/47480984/55859887-ae9adb00-5b7b-11e9-9807-852ac69c22e7.png)
+![](https://user-images.githubusercontent.com/47480984/55888729-94332280-5bb8-11e9-9265-dbbbf8504490.png)
 Papildinājām dienasgrāmatu.
 
