@@ -60,4 +60,6 @@ Attāluma sensors.
 Titullapa mājas lapai.
 #### Paveiktais:
 Ir izveidots HTML mokaps.
+Pievienojām daļēji strādājošu attāluma sensoru.
+Papildinājām dienasgrāmatu.
 
