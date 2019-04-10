@@ -56,4 +56,8 @@ https://github.com/CodeHuntress/Paregis/tree/master/Pogas
 Tiek strādāts pie HTML mokapa.
 Tiek papildināta jeb izveidota darba diensagrāmata.
 Tiek apgūtas vairākas funkcijas un iespējas, ko piedāvā GitHubs.
+Attāluma sensors.
+Titullapa mājas lapai.
+#### Paveiktais:
+Ir izveidots HTML mokaps.
 
