@@ -64,3 +64,13 @@ Pievienojām daļēji strādājošu Pir kustību sensoru.
 ![](https://user-images.githubusercontent.com/47480984/55888729-94332280-5bb8-11e9-9265-dbbbf8504490.png)
 Papildinājām dienasgrāmatu.
 
+### 4.Ned 10.aprīlis - 17.aprīlis: Pir kustības sensors, Raspberry pi, darba dienasgrāmata.
+#### Vēlamais: 
+Sataisīt avenes, lai tās strādā.
+Tiek pievienots Pir kustības sensors un tas strādā.
+Tiek papildināta darba dienasgrāmata.
+Izveidot visas vai lielāko daļu lapu izmantojot html, lai vēlāk var šīs lapas likt avenē.
+
+### Paveiktais:
+
+
