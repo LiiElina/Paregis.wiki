@@ -72,5 +72,6 @@ Tiek papildināta darba dienasgrāmata.
 Izveidot visas vai lielāko daļu lapu izmantojot html, lai vēlāk var šīs lapas likt avenē.
 
 ### Paveiktais:
+![](https://user-images.githubusercontent.com/47480984/56266661-6fc5d180-60f5-11e9-8c98-fa66790fbda3.png)
 
 
