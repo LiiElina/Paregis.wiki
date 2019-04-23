@@ -76,6 +76,9 @@ Izveidot visas vai lielāko daļu lapu izmantojot html, lai vēlāk var šīs la
 ![](https://user-images.githubusercontent.com/47480984/56266661-6fc5d180-60f5-11e9-8c98-fa66790fbda3.png)
 ## Sākuma lapa:
 ![](https://user-images.githubusercontent.com/47480984/56269468-668c3300-60fc-11e9-8859-79eaaa254af3.png)
+### 5.Ned 17.aprīlis - 24.aprīlis:
+#### Vēlamais:
+#### Paveiktais:
 ![](https://user-images.githubusercontent.com/47480984/56370662-50699a00-6204-11e9-8c57-265b233c26ca.png)
 ## Laika prognoze:
 ![](https://user-images.githubusercontent.com/47480984/56370603-2e701780-6204-11e9-9414-09f7841879f5.png)
