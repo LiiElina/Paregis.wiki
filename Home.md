@@ -82,143 +82,118 @@ Izveidot visas vai lielāko daļu lapu izmantojot html, lai vēlāk var šīs la
 ![](https://user-images.githubusercontent.com/47480984/56370705-624b3d00-6204-11e9-991a-f2221bf7844b.png)
        
 
-                <!DOCTYPE html>
-                   <head>
-                      <title>{{ title }}</title>
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <title>{{ title }}</title>
       
-      
-      
-                      <META HTTP-EQUIV="refresh" CONTENT="10">
-                   </head>
+          <META HTTP-EQUIV="refresh" CONTENT="10">
+      </head>
+      <body>
+        <center>   <h1>paregojums</h1> 
 
-                   <body>
-   
-   
-   
-                        <center>   <h1>paregojums</h1> 
-      
-      
-                      <button type="button" onclick="alert('{{time}}')">Tavs paregojums!</button> </center>
+        <button type="button" onclick="alert('{{time}}')">Tavs paregojums!</button> </center>
     
-                  </body>
-               </html>`
+      </body>
+    </html>`
 
-## Laika prognoze UPGRADE!
+## Laika prognoze(9.lapa) UPGRADE!
 ![](https://user-images.githubusercontent.com/47480984/56610017-315d7480-6617-11e9-8b76-a416c37f441d.png)
-             <!--LAPA, KURAA IR LAIKAPSTAAKLI  -->
+    <!--LAPA, KURAA IR LAIKAPSTAAKLI  -->
 
-          <!DOCTYPE html>
-          <html>
-           <head>
-             <title>Devitais</title>
-               <center><h1>Laikapstakli</h1></center>
-           </head>
-           <body>
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <title>Devitais</title>
+        <center><h1>Laikapstakli</h1></center>
+      </head>
+      <body>
+        <br />
+        <br />
+        <br />
+        <h1>
+          <div>  
+    <!-- ________________________________-VirSraksti_________________--->
 
+        <span style="text-align:left;">Laikapstakli sodien </span> 
+        <span style="float:right;">Laikapstakli ritdienai   </span>
 
-             <br />
-             <br />
-             <br />
-             <h1><div>  
+          </div>
+        </h1>
 
-           <!-- ________________________________-VirSraksti_________________--->
+    <!-- ________________________________-prognoze rit/sodien_________________--->
 
-             <span style="text-align:left;">Laikapstakli sodien </span> 
-             <span style="float:right;">Laikapstakli ritdienai   </span>
+        <h3>
+          <div>  
+            <span style="text-align:left;">  Laiks bus {{nez}} tacu briziem bus nedaudz {{nez2}} </span> 
+            <span style="float:right;">Laiks bus {{nez3}}, tacu briziem bus nedaudz {{nez4}}  </span>
+          </div>
+        </h3>
 
-           </div></h1>
+        <br/>
+        <br/>
+ 
+    <!-- ________________________________-nakosa nedela_________________--->
 
+        <div>
+          <h1><center>Laikapstakli nakamajai nedelai</center></h1>
+          <br />
+          <h4><center>Laiks bus {{nez2}}, tacu briziem bus nedaudz {{nez3}}</center></h4>
 
+        </div>
 
-          <!-- ________________________________-prognoze rit/sodien_________________--->
+    <!--                                 ATPAKAL                -->
+        
+        <a href="http://192.168.43.169">Atpakal</a> 
 
-            <h3><div>  
-              <span style="text-align:left;">  Laiks bus {{nez}} tacu briziem bus nedaudz {{nez2}} </span> 
-              <span style="float:right;">Laiks bus {{nez3}}, tacu briziem bus nedaudz {{nez4}}  </span>
-            </div></h3>
-
-             <br/>
-             <br/>
-
-           <!-- ________________________________-nakosa nedela_________________--->
-
-             <div>
-               <h1><center>Laikapstakli nakamajai nedelai</center></h1>
-               <br />
-               <h4><center>Laiks bus {{nez2}}, tacu briziem bus nedaudz {{nez3}}</center></h4>
-
-             </div>
-
-             <!--                                 ATPAKAL                -->
-
-               <a href="http://192.168.43.169">Atpakal</a> 
-
-           </body>
-         </html>    
+      </body>
+    </html>    
 ## Horoskops:
 ![](https://user-images.githubusercontent.com/47480984/56610123-6e296b80-6617-11e9-9e3b-3524466ec5d3.png)
 ## Horoskops UPGRADE!
 ![](https://user-images.githubusercontent.com/47480984/56610446-15a69e00-6618-11e9-8da7-3ff192096891.png)
 ![](https://user-images.githubusercontent.com/47480984/56610540-57374900-6618-11e9-85c1-cd237658f989.png)
-<!--ASTOTA LAPA, LAPA, KURAA TIEK IEVADIITS HOROSKOOPS UN TIEK "PAREGOTS" -->
-        <!DOCTYPE html>
-        <html>
+    <!--ASTOTA LAPA, LAPA, KURAA TIEK IEVADIITS HOROSKOOPS UN TIEK "PAREGOTS" -->
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <title>sodienas horoskops</title>
+        <center><h1>Sodienas horoskops</h1></center>
+      </head>
+    <body>
 
-          <head>
+      <br />
+      <br />
+      <br />
+      <center>
 
-            <title>sodienas horoskops</title>
+    <!--_______________________________________ forma, kur tiek ievadits horoskops_____________- -->
 
-              <center><h1>Sodienas horoskops</h1></center>
-          </head>
-          <body>
-
-
-            <br />
-            <br />
-            <br />
-              <center>
-
-                <!--_______________________________________ forma, kur tiek ievadits horoskops_____________- -->
-
-                <form action="{{ url_for('astotais') }}" method="post">
-                  <input type="text" name="expression" />
-                  <input type="submit" value="Ievadit" />
-                </form>
-            <br/>
+      <form action="{{ url_for('astotais') }}" method="post">
+        <input type="text" name="expression" />
+        <input type="submit" value="Ievadit" />
+      </form>
+      <br/>
  
-                <!--_______________________________________ saraksta ar, kuram kas pieder_____________- -->
+    <!--_______________________________________ saraksta ar, kuram kas pieder_____________- -->
  
-                  <h4>Ievadi <b>ciparu</b> atbilstosi horoskopam! </h4>
-                  <h3>1)------Auns</h3>
-                  <h3>2)------Versis</h3>
+      <h4>Ievadi <b>ciparu</b> atbilstosi horoskopam! </h
+      <h3>1)------Auns</h3>
+      <h3>2)------Versis</h3>
+      <h3>3)------Dvini</h3>
+      <h3>4)------Vezis</h3>
+      <h3>5)------Lauva</h3>
+      <h3>6)------Jaunava</h3>
+      <h3>7)------Svari</h3>
+      <h3>8)------Skorpions</h3>
+      <h3>9)------Strelnieks</h3>
+      <h3>10)-----Mezazis</h3>
+      <h3>11)-----Udensvirs</h3>
+      <h3>12)-----Zivis</h3>
 
-                  <h3>3)------Dvini</h3>
+      </center>
 
-                  <h3>4)------Vezis</h3>
-
-                  <h3>5)------Lauva</h3>
-
-                  <h3>6)------Jaunava</h3>
+      <a href="http://192.168.43.169/">Atpakal</a> 
  
-                  <h3>7)------Svari</h3>
-
-                  <h3>8)------Skorpions</h3>
-
-                  <h3>9)------Strelnieks</h3>
-
-                  <h3>10)-----Mezazis</h3>
-
-                  <h3>11)-----Udensvirs</h3>
-
-                  <h3>12)-----Zivis</h3>
-
-               </center>
-
-               <a href="http://192.168.43.169/">Atpakal</a> 
- 
- 
- 
- 
-
-            </body>
-          </html> 
+      </body>
+    </html> 
