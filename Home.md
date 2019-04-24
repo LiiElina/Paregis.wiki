@@ -153,7 +153,8 @@ Izveidot visas vai lielāko daļu lapu izmantojot html, lai vēlāk var šīs la
     </html>    
 ## Horoskops:
 ![](https://user-images.githubusercontent.com/47480984/56610123-6e296b80-6617-11e9-9e3b-3524466ec5d3.png)
-## Horoskops UPGRADE!
+## Horoskops UPDATE!
+https://github.com/CodeHuntress/Paregis/issues/4
 ![](https://user-images.githubusercontent.com/47480984/56610446-15a69e00-6618-11e9-8da7-3ff192096891.png)
 ![](https://user-images.githubusercontent.com/47480984/56610540-57374900-6618-11e9-85c1-cd237658f989.png)
     <!--ASTOTA LAPA, LAPA, KURAA TIEK IEVADIITS HOROSKOOPS UN TIEK "PAREGOTS" -->
