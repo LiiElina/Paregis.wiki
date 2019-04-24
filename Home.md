@@ -200,6 +200,7 @@ https://github.com/CodeHuntress/Paregis/issues/4
     </html> 
 
 .....
+
     <!--LAPA, KURAA TIEK PARAADIITS HOROSKOPS -->
     <!DOCTYPE html>
     <html>
