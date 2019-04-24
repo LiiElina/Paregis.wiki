@@ -199,6 +199,32 @@ https://github.com/CodeHuntress/Paregis/issues/4
       </body>
     </html> 
 
+#### Main kods:
+    <!--LAPA, KURAA NOTIKA TESTI UN TAMIIDZIIGAS LIETAS, LAPA, KURAA IR BILDE, SENSORU OUTPUTS UN KAUT KAADA PAREGOJUMA 
+    FIGNA
+        LAPA TIEK PAARLAADETA IK PEEC 10 SEKUNDEM :D
+    -->
+
+    <!DOCTYPE html>
+      <head>
+        <title>{{ title }}</title>
+      
+        <META HTTP-EQUIV="refresh" CONTENT="10">
+      </head>
+      <body>
+   
+      <center>   <h1>paregojums</h1> 
+      
+        <button type="button" onclick="alert('{{time}}')">Tavs paregojums!</button> </center>
+        <p> <img src="{{url_for('static', filename='images/grupa.jpg')}}"></p>
+     
+        <h4>{{ jaa }} </h4>
+          <a href="http://192.168.43.169/astotais">Astotais</a> 
+          <a href="http://192.168.43.169:80/devitais">Devitais</a> 
+    
+      </body>
+    </html>
+
 ### 6.Ned 24.aprīlis-1.maijs: Pabeidzam HTML lapas.
 #### Vēlamais: Pabeidzam visas vajadzīgās HTML lapas. Ja viss tiek paveikts laikā sākam visu likt kopā.
 #### Paveiktais:
