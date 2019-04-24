@@ -73,9 +73,9 @@ Izveidot visas vai lielāko daļu lapu izmantojot html, lai vēlāk var šīs la
 
 ### Paveiktais:
 #### Sākums veiksmes testiņam:
-![](https://user-images.githubusercontent.com/47480984/56266661-6fc5d180-60f5-11e9-8c98-fa66790fbda3.png)
+https://github.com/CodeHuntress/Paregis/issues/6
 #### Sākuma lapa:
-![](https://user-images.githubusercontent.com/47480984/56269468-668c3300-60fc-11e9-8859-79eaaa254af3.png)
+https://github.com/CodeHuntress/Paregis/issues/7
 
 ### 5.Ned 17.aprīlis - 24.aprīlis: HTML lapas.
 ### Vēlamais: Pabeigtas visas HTML lapas.
