@@ -244,6 +244,200 @@ https://github.com/CodeHuntress/Paregis/issues/4
       </body>
     </html>
 
+#### Python kods:
+    # html un pitona kopums noziimee, ka taa ir vieta, kur "savienojas" jeb python skripts komunicee ar html lapu.
+    #
+    #
+    from flask import Flask,request, render_template
+    import RPi.GPIO as GPIO
+    import time
+
+    GPIO.setwarnings(False)
+    GPIO.setmode(GPIO.BCM)
+    GPIO.setup(17,GPIO.OUT)
+    GPIO.setup(27,GPIO.OUT)
+
+ 
+    app = Flask(__name__)
+    import random 
+
+    #--------------------------------- laikapstakli un ... nez :D
+
+    siti = ["karoti", "amuru", "fizikas bibeli", "depresiju"]
+    laiks = ["labs", "slikts", "nu taads", "janciigs", "traks"]
+    laiks2 = ["labs", "slikts", "nu taads", "janciigs", "traks"]
+    laiks3 = ["labs", "slikts", "nu taads", "janciigs", "traks"]  
+    laiks4 = ["labs", "slikts", "nu taads", "janciigs", "traks"]
+
+    # -------------------------- horoskopi :D -------------------------
+
+    auns = ["veiksies milestiba", "bus slikti", "tu atradisi ko parsteidzosu", "uzspides laime", "tu gusi kadu svarigu 
+    atzinu no dzives"]
+    versis = ["tev bus svaigs udens", "iepatiksies taa jaunaa jaka", "bus traka nedelas nogale", "bus kaislis vakars", 
+    "tev bus traki jaani un liigo"]
+    dvini = ["piezvanis kaada svariga persona", "bus iespeja parunat ar prezidentu", "bus nelabi pec pasedesanas ar 
+    draugiem", "gaidams gimenes pieagums", "laimesi loterija"]
+    vezis = ["labs", "slikts", "nu taads", "janciigs", "traks"]
+    lauva = ["paveikseis un tu atradisi dziives jeegu", "uzdavinas kaut ko, ko tu sen jau kaaro", "nu taads", "janciigs", 
+    "traks"]
+    jaunava = ["naks apgaismiba", "bus slikti", "bus pazudusi kilogrami", "janciigs", "bus nosaulotas rokas"]
+    svari = ["bus beidzot labi", "bus paradijies puncis", "bus labas zinas", "bus traka vasara", "paveiksies atrast jaanos 
+    papardes ziedu"]
+    skorpions = ["bus skaista diena", "buus labas pusdienas eedniicaa ", "bus problemas", "tulit iemetis ar kreslu", "bus 
+    smags celojums vasaraa"]
+    strelnieks = ["bus daudz nocenotaas bulcinas ekleraa", "bus jauni draugi", "tev atradiiseis iistaa un likteniigaa 
+    saderiiba tinderii", "iedos papildus kotleti eedniicaa", "bus sekmigs sis semestris"]
+    mezazis = ["bus iesaulotas brilles vasaraa", "bus piedziivojumiem bagaata vasara", "bus jauni draugi", "izkritis 
+    kabata", "atsiesies kurpe"]
+    udensvirs = ["nav iespejams noteikt horoskopu", "ir skaistas acis", "bus jaiet pie zobu daktera", "driz izladesies 
+    telefons", "bus probleemas no skolotaaja"]
+    zivis = ["sagribesies doties celojuma", "nokritis kas svarigs", "bus ne paaraak patikama diena", "iepatiksies 
+    kaads/kada", "bus traka diena"]
+
+
+
+
+    # __________________________________________ sakuma laba ar sensoriem un attelu ________
+
+    app.add_url_rule('/images/<path:filename>', endpoint='images', view_func=app.send_static_file)
+    @app.route("/")
+    def hello():
+  
+      # __________________________________________ sesors, ja kada no tiem, c = ej prom preteji c = staavi tur!  ________
+  
+                  while True:
+                                i=GPIO.input(17)
+                                a=GPIO.input(27)
+                                time.sleep(1)
+                                if i==1 or a==1 :            
+                                         c="ej prom"
+                     
+                                else: 
+                                         c="staavi tur"
+   
+       #___________________________________________--  html un pitona kopums
+   
+                                templateData = {
+     
+                                  'time': random.choice(siti),
+                                  'jaa':c
+                              
+      
+        }
+ 
+   
+                          return render_template('main.html', **templateData)
+                            
+          
+               
+               
+               
+               
+               
+                    # ______________________________________ astotaa lapa_________________________--  
+               
+    @app.route('/astotais', methods=['GET', 'POST'])
+    def astotais():
+             rez = 1
+             global rez
+
+      # ______________________________________ formas nolasissana ___________________________________-- 
+        
+             g='ok' 
+             if request.method == 'POST':
+                                         rez = request.form['expression']
+                                     
+                                         return pare()
+             else:
+                  g='ok'
+         
+               
+                                     
+    # ______________________________________ html un pitona kopums_________________________-- 
+                                     
+                   templateData = {
+                                       'aha': g                                 
+                      }         
+                  return render_template('astotais.html', **templateData)
+              
+              
+              
+                     # ______________________________________ paregojums_________________________--               
+                            
+
+    @app.route('/pare')
+    def pare():
+
+     #________________________________________ atkariiba no 8. lapaa formaa ievadiita, izvelk listi_______________
+    # 
+
+            global rez      
+            if rez=='1':
+                        p=random.choice(auns)
+        
+            elif rez =='2':
+                           p=random.choice(versis)
+            elif rez =='3':
+                            p=random.choice(dvini) 
+            elif rez =='4':
+                           p=random.choice(vezis)                             
+            elif rez =='5':
+                           p=random.choice(lauva)
+            elif rez =='6':
+                           p=random.choice(jaunava)              
+            elif rez =='7':
+                           p=random.choice(svari)
+            elif rez =='8':
+                           p=random.choice(skorpions)
+            elif rez =='9':
+                           p=random.choice(strelnieks) 
+            elif rez =='10':
+                           p=random.choice(mezazis)
+            elif rez =='11':
+                           p=random.choice(udensvirs)
+            elif rez =='12':
+                           p=random.choice(zivis)                                                                                      
+            else:
+                 p="jaamaacaas lasiit!!!"
+        
+        
+           
+  
+      # ______________________________________ html un pitona kopums_________________________-- 
+                      
+            templateData = {
+                                                               'pare': p
+                     }         
+            return render_template('pare.html', **templateData)
+        
+        
+              
+              
+                                     
+      # ______________________________________ devitaaa lapa___________________________
+                                     
+    @app.route('/devitais')
+    def devitais():
+         
+  
+      # ______________________________________ html un pitona kopums_________________________-- 
+                      
+                   templateData = {
+                                                                'nez': random.choice(laiks),
+                                                                'nez2': random.choice(laiks2),
+                                                                'nez3': random.choice(laiks3),
+                                                                'nez4': random.choice(laiks4),
+                  }             
+                   return render_template('devitais.html', **templateData)
+                  
+
+                                   
+
+    if __name__ == "__main__":
+       app.run(host='0.0.0.0', port=80, debug=True)
+
+
+
 ### 6.Ned 24.aprīlis-1.maijs: Pabeidzam HTML lapas.
 #### Vēlamais: Pabeidzam visas vajadzīgās HTML lapas. Ja viss tiek paveikts laikā sākam visu likt kopā.
 #### Paveiktais:
