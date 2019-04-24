@@ -198,3 +198,15 @@ https://github.com/CodeHuntress/Paregis/issues/4
  
       </body>
     </html> 
+
+### 6.Ned 24.aprīlis-1.maijs: Pabeidzam HTML lapas.
+#### Vēlamais: Pabeidzam visas vajadzīgās HTML lapas. Ja viss tiek paveikts laikā sākam visu likt kopā.
+#### Paveiktais:
+
+### 7.Ned 1.maijs-8.maijs: 
+#### Vēlamais: Liekam visu kopā. Pievienojam visus vajadzīgos sensorus un citas komponentes.
+#### Paveiktais:
+
+### 8.Ned 8.maijs-15.maijs:
+#### Vēlamais: Pabeidzam.
+#### Paveiktais:
