@@ -199,6 +199,24 @@ https://github.com/CodeHuntress/Paregis/issues/4
       </body>
     </html> 
 
+.....
+    <!--LAPA, KURAA TIEK PARAADIITS HOROSKOPS -->
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>Page Title</title>
+    </head>
+    <body>
+
+      <h1><center>Tavs paregojums</center></h1>
+      <br/>
+        <center><p>Tev {{pare}}</p><center>
+      <br/>
+      <br/>
+        <a href="http://192.168.43.169/">Atpakal uz saakumu</a> 
+    </body>
+    </html> 
+
 #### Main kods:
     <!--LAPA, KURAA NOTIKA TESTI UN TAMIIDZIIGAS LIETAS, LAPA, KURAA IR BILDE, SENSORU OUTPUTS UN KAUT KAADA PAREGOJUMA 
     FIGNA
