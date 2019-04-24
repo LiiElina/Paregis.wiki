@@ -80,10 +80,9 @@ Izveidot visas vai lielāko daļu lapu izmantojot html, lai vēlāk var šīs la
 #### Vēlamais:
 #### Paveiktais:
 ![](https://user-images.githubusercontent.com/47480984/56370662-50699a00-6204-11e9-8c57-265b233c26ca.png)
-## Laika prognoze:
-![](https://user-images.githubusercontent.com/47480984/56370603-2e701780-6204-11e9-9414-09f7841879f5.png)
 ![](https://user-images.githubusercontent.com/47480984/56370705-624b3d00-6204-11e9-991a-f2221bf7844b.png)
-       
+## Laika prognoze:
+https://github.com/CodeHuntress/Paregis/issues/5
 
     <!DOCTYPE html>
     <html>
@@ -101,9 +100,9 @@ Izveidot visas vai lielāko daļu lapu izmantojot html, lai vēlāk var šīs la
     </html>`
 
 ## Laika prognoze(9.lapa) UPGRADE!
-![](https://user-images.githubusercontent.com/47480984/56610017-315d7480-6617-11e9-8b76-a416c37f441d.png)
+https://github.com/CodeHuntress/Paregis/issues/5
+    
     <!--LAPA, KURAA IR LAIKAPSTAAKLI  -->
-
     <!DOCTYPE html>
     <html>
       <head>
@@ -152,11 +151,8 @@ Izveidot visas vai lielāko daļu lapu izmantojot html, lai vēlāk var šīs la
       </body>
     </html>    
 ## Horoskops:
-![](https://user-images.githubusercontent.com/47480984/56610123-6e296b80-6617-11e9-9e3b-3524466ec5d3.png)
-## Horoskops UPDATE!
 https://github.com/CodeHuntress/Paregis/issues/4
-![](https://user-images.githubusercontent.com/47480984/56610446-15a69e00-6618-11e9-8da7-3ff192096891.png)
-![](https://user-images.githubusercontent.com/47480984/56610540-57374900-6618-11e9-85c1-cd237658f989.png)
+
     <!--ASTOTA LAPA, LAPA, KURAA TIEK IEVADIITS HOROSKOOPS UN TIEK "PAREGOTS" -->
     <!DOCTYPE html>
     <html>
@@ -171,7 +167,7 @@ https://github.com/CodeHuntress/Paregis/issues/4
       <br />
       <center>
 
-    <!--_______________________________________ forma, kur tiek ievadits horoskops_____________- -->
+    <!--______________________ forma, kur tiek ievadits horoskops_____________- -->
 
       <form action="{{ url_for('astotais') }}" method="post">
         <input type="text" name="expression" />
@@ -179,7 +175,7 @@ https://github.com/CodeHuntress/Paregis/issues/4
       </form>
       <br/>
  
-    <!--_______________________________________ saraksta ar, kuram kas pieder_____________- -->
+    <!--______________________ saraksta ar, kuram kas pieder_____________- -->
  
       <h4>Ievadi <b>ciparu</b> atbilstosi horoskopam! </h
       <h3>1)------Auns</h3>
