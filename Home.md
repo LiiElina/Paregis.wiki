@@ -440,12 +440,12 @@ https://github.com/CodeHuntress/Paregis/issues/4
 
 ### 6.Ned 24.aprīlis-1.maijs: Pabeidzam HTML lapas.
 #### Vēlamais: Pabeidzam visas vajadzīgās HTML lapas. Ja viss tiek paveikts laikā sākam visu likt kopā.
-#### Paveiktais:
+#### Paveiktais: Netika pabeigtas visas lapas.
 
 ### 7.Ned 1.maijs-8.maijs: 
 #### Vēlamais: Liekam visu kopā. Pievienojam visus vajadzīgos sensorus un citas komponentes.
-#### Paveiktais:
+#### Paveiktais: Nevar savienot visu kopā ar aveni.
 
 ### 8.Ned 8.maijs-15.maijs:
 #### Vēlamais: Pabeidzam.
-#### Paveiktais:
+#### Paveiktais: Nav pabeigts darbs. Nav ne jausmas kā viņu pabeigt.
