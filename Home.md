@@ -449,3 +449,6 @@ https://github.com/CodeHuntress/Paregis/issues/4
 ### 8.Ned 8.maijs-15.maijs:
 #### Vēlamais: Pabeidzam.
 #### Paveiktais: Nav pabeigts darbs. Nav ne jausmas kā viņu pabeigt.
+
+### 15.maijs-22.maijs:
+#### Paveiktais: Pabeidzām visu.
